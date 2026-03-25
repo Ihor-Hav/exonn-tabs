@@ -1,8 +1,18 @@
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import DynamicPage from "./DynamicPage";
+import Layout from "./components/layout";
+
 function App() {
   return (
-    <div>
-      <h1 className="text-center text-7xl text-red-600">Hello World</h1>
-    </div>
+    <>
+      <Router>
+        <Routes>
+          <Route path="/" element={<Layout />}>
+            <Route path="*" element={<DynamicPage />} />
+          </Route>
+        </Routes>
+      </Router>
+    </>
   );
 }
 

@@ -1,0 +1,33 @@
+import {
+  LayoutDashboard,
+  Landmark,
+  Phone,
+  FileText,
+  ShoppingCart,
+  BarChart2,
+  Mail,
+  Settings,
+  HelpCircle,
+  Package,
+  List,
+  CreditCard,
+  Clipboard,
+  Archive,
+} from "lucide-react";
+
+export const iconMap: Record<string, TSX.Element> = {
+  "/dashboard": <LayoutDashboard />,
+  "/banking": <Landmark />,
+  "/telefonie": <Phone />,
+  "/accounting": <FileText />,
+  "/verkauf": <ShoppingCart />,
+  "/statistik": <BarChart2 />,
+  "/post-office": <Mail />,
+  "/administration": <Settings />,
+  "/help": <HelpCircle />,
+  "/warenbestand": <Package />,
+  "/auswahlisten": <List />,
+  "/einkauf": <CreditCard />,
+  "/rechn": <Clipboard />,
+  "/logerverwaultung": <Archive />,
+};
